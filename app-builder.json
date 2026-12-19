@@ -1,0 +1,54 @@
+{
+  "app_name": "WiFi Studio",
+  "package_name": "wifi-studio",
+  "bin_name": "wifi-studio",
+  "version": "0.1.1",
+  "description": "Non-root 2.4 GHz Wi-Fi engineering, Bell-Curve channel planner, Beacon IE Grade A-F, Evil-Twin WIDS, Through-Wall Motion & 3-Model INT8 ML",
+  "store": {
+    "summary": "2.4 GHz Wi-Fi Bell-Curve planner, IE Grade A-F, Evil-Twin WIDS & 3-Model ML",
+    "description": "WiFi Studio is a non-root 2.4 GHz Wi-Fi engineering, WIDS & EDC sensing lab for CardputerZero: 6 Guided Quick Missions, parabolic 22 MHz Bell-Curve channel planner, 802.11 Beacon IE Forensics & Security Grade A-F, SHA-256 Evil-Twin WIDS, Through-Wall Wi-Fi Motion Tripwire, Crowd Pulse, Hidden Camera Sweep, Room Heatmap, Wake-on-LAN, 3 embedded Pure-Go INT8 neural models (WiFiAPNet-1D, WiFiMotionNet-1D, WiFiThreatAE), RadioTap PCAP export, and opt-in 24-tool MCP.",
+    "locales": {
+      "en": {
+        "title": "WiFi Studio",
+        "summary": "2.4 GHz Wi-Fi Bell-Curve planner, IE Grade A-F, Evil-Twin WIDS & 3-Model ML"
+      },
+      "ru": {
+        "title": "WiFi Studio",
+        "summary": "Анализатор Wi-Fi 2.4 ГГц, каналы, аудит IE A-F, Evil-Twin WIDS и 3 ML-модели"
+      },
+      "zh-CN": {
+        "title": "WiFi Studio",
+        "summary": "2.4 GHz Wi-Fi 信道规划、IE 安全评级 A-F、伪热点 WIDS 与 3 模型端侧 ML"
+      }
+    },
+    "icon": "assets/images/wifi-studio-icon.png",
+    "screenshots": [
+      "assets/screenshots/home.png",
+      "assets/screenshots/spectrum.png",
+      "assets/screenshots/ie_forensics.png",
+      "assets/screenshots/wids.png",
+      "assets/screenshots/motion.png",
+      "assets/screenshots/heatmap.png"
+    ],
+    "categories": [
+      "Radio & Comms",
+      "Security"
+    ],
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    },
+    "author": {
+      "display_name": "Zhenya",
+      "github": "igenexxx"
+    },
+    "license": "MIT",
+    "share_code": "WF24",
+    "source_repo": "https://github.com/igenexxx/wifi-studio"
+  }
+}
